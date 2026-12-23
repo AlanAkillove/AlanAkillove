@@ -1,53 +1,36 @@
-# Aki / Alan
+# Jianqiu Zheng / Aki
 
-<p align="center">
-  <strong>Mathematics × AI × Reliable Research Systems</strong>
-</p>
+**Mathematics · AI · Engineering**
 
-<p align="center">
-  Combinatorics · AI4Math · Formal Verification · Scientific Computing
-</p>
-
-<p align="center">
-  <sub>Undergraduate in Information and Computing Science</sub>
-</p>
-
-<p align="center">
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/research-map-dark.svg">
-    <img src="assets/research-map-light.svg" alt="Research map from mathematical research and computational exploration to formal verification, AI for mathematics, and reliable research systems" width="820">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stillness-dark.svg">
+    <img src="assets/stillness-light.svg" alt="Stillness — six curves flowing across green hills beneath a setting sun.">
   </picture>
 </p>
 
-## About
+I'm an undergraduate in Information and Computing Science at Chongqing University of Education (Class of 2027).
 
-I work at the intersection of mathematics and AI, turning mathematical questions into reproducible computational artifacts, machine-checkable proofs, and auditable AI-assisted research workflows.
+Much of what I enjoy lies somewhere between mathematics and computation. I like working through an idea on paper, writing code to test it, and seeing where it leads.
 
-## Research Interests
+I'm currently exploring language models and AI applications, with a growing interest in how we evaluate their behavior and reliability.
 
-**Primary:** `Combinatorics` · `AI for Mathematics` · `Formal Verification` · `Scientific Computing`<br>
-**Supporting:** `Reliable AI Agents / Research Workflows` · `Computer Vision / Machine Learning`
+*Open to internships in AI application development and model evaluation.*
 
-## Selected Work
+## Selected projects
 
-| Project | Area | Evidence |
-| --- | --- | --- |
-| [theta-nnn-one-lean](https://github.com/AlanAkillove/theta-nnn-one-lean) | Formal Mathematics | Lean 4 / Mathlib · paper-to-Lean map · machine-checkable proofs |
-| [ProofForge](https://github.com/AlanAkillove/ProofForge) | AI4Math | falsification · Proof DAGs · Lean traces · artifact audits |
-| [Manifold-Microchannel-Thermal-Optimization](https://github.com/AlanAkillove/Manifold-Microchannel-Thermal-Optimization) | Scientific Computing | surrogate validation · holdout checks · Pareto optimization |
-| [MMSkills](https://github.com/AlanAkillove/MMSkills) | Research Workflows | problem-first modeling · independent review · deterministic QA |
-| [CVLab](https://github.com/AlanAkillove/CVLab) | ML Systems | experiment tracking · diagnostics · CLI / web interface |
+**[ProofForge](https://github.com/AlanAkillove/ProofForge)** — A Codex plugin that keeps track of mathematical claims, proof dependencies, and searches for counterexamples. Its [schema checks](https://github.com/AlanAkillove/ProofForge/blob/main/scripts/validate_artifacts.py) validate the structure of those records.
 
-## Recent Work
+**[CVLab](https://github.com/AlanAkillove/CVLab)** — A Python tool for tracking PyTorch experiments in SQLite. The [training example](https://github.com/AlanAkillove/CVLab/blob/main/examples/quickstart.py) shows how to record metrics and inspect gradients.
 
-- **September 2026** — [Manifold-Microchannel-Thermal-Optimization](https://github.com/AlanAkillove/Manifold-Microchannel-Thermal-Optimization) published an initial reproducible scientific-computing release and follow-up reproducibility notes.
-- **September 2026** — [MMSkills](https://github.com/AlanAkillove/MMSkills) strengthened quality boundaries, independent review, and evidence-first writing checks.
-- **July 2026** — [theta-nnn-one-lean](https://github.com/AlanAkillove/theta-nnn-one-lean) reached `v1.0.0` with a paper-to-Lean theorem guide.
+**[Candidate grounding](https://github.com/AlanAkillove/calibrated-candidate-grounding)** — How does OpenCLIP’s confidence change when the correct image region is missing? This study explores calibration and when to abstain.
 
-## Community & Teaching
+## Math & algorithms
 
-[ACM](https://github.com/AlanAkillove/ACM) — Algorithm and mathematical foundations knowledge base for CQUE-ACMers, including structured notes, derivations, and reference implementations.
+I captained my university’s first competitive programming team and helped write problems for five campus contests. Our [team notebook](https://github.com/AlanAkillove/ACM) collects derivations and reference implementations.
 
-## Contact
+[Theta graphs in Lean](https://github.com/AlanAkillove/theta-nnn-one-lean) uses Lean 4 and Mathlib to formalize when the Whitney numbers of the second kind of Θ(n, n, n, 1) are log-concave.
 
-[Email](mailto:2577135531@qq.com) · [GitHub](https://github.com/AlanAkillove)
+---
+
+*Stillness* · The hills and six curves in the banner are drawn with finite Fourier series.
