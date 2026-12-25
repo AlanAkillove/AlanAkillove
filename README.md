@@ -19,45 +19,40 @@ I'm currently exploring language models and AI applications, with a growing inte
 
 ## Selected work
 
-### Mathematics × AI
-*Tools and formalizations for mathematics done with machines.*
+### AI & Engineering
 
-**[ProofForge](https://github.com/AlanAkillove/ProofForge)** — A Codex plugin and skill suite for artifact-gated AI-assisted mathematics: problem contracts, falsification reports, proof DAGs, and Lean traces, checked by [schema validators](https://github.com/AlanAkillove/ProofForge/blob/main/scripts/validate_artifacts.py).
+**[ProofForge](https://github.com/AlanAkillove/ProofForge)** — A Codex plugin for exploring conjectures, searching for counterexamples, and tracking how proofs depend on earlier results.
 
-**[Theta graphs in Lean](https://github.com/AlanAkillove/theta-nnn-one-lean)** — Lean 4 and Mathlib formalization of when the Whitney numbers of the second kind of Θ(n, n, n, 1) are log-concave. Companion computational studies are collected in the [theta matroids series](https://github.com/AlanAkillove/theta-matroids).
+**[Candidate Grounding](https://github.com/AlanAkillove/calibrated-candidate-grounding)** — Can we trust OpenCLIP's confidence when the candidate regions change or the correct region is missing?
 
-### Reliability & evaluation
-*When a model's confidence can — and cannot — be trusted.*
+**[CVLab](https://github.com/AlanAkillove/CVLab)** — A Python toolkit for tracking PyTorch experiments, comparing metrics, and inspecting gradients.
 
-**[Candidate grounding](https://github.com/AlanAkillove/calibrated-candidate-grounding)** — A frozen reliability study of visual grounding with OpenCLIP: how confidence and calibration shift when candidate sets change or the correct region is missing, and when a model should abstain.
+### Mathematics & Scientific Computing
 
-### Modeling & scientific computing
-*One finished modeling study, and the workbench built while doing it.*
+**[Theta Matroids](https://github.com/AlanAkillove/theta-matroids)** — When do Whitney numbers lose log-concavity in generalized theta graphs? I explore this question with exact computations and a [Lean 4 formalization](https://github.com/AlanAkillove/theta-nnn-one-lean) of the symmetric case.
 
-**[Manifold microchannel optimization](https://github.com/AlanAkillove/Manifold-Microchannel-Thermal-Optimization)** — Reproducible physics-guided modeling, surrogate prediction, and multi-objective Pareto optimization for chip cooling, with a compiled paper and reproducibility checks.
+**[Microchannel Optimization](https://github.com/AlanAkillove/Manifold-Microchannel-Thermal-Optimization)** — I use physical models and surrogate predictions to study the trade-offs between cooling a chip and pumping coolant through tiny channels.
 
-**[MMSkills](https://github.com/AlanAkillove/MMSkills)** — A human–AI math modeling workbench: Modeler, Computationalist, and Writer entry points with progressive skill loading, evidence checks, and contract tests.
+### Teaching & Open Source
 
-### Teaching & tools
-*Materials and small tools for learning, reading, and problem solving.*
+I captained my university's first competitive programming team and helped write problems for five campus contests. Our **[ACM Knowledge Base](https://github.com/AlanAkillove/acm-knowledge-base)** collects 111 articles on algorithms and mathematics with C++ and Python examples.
 
-**[ACM knowledge base](https://github.com/AlanAkillove/acm-knowledge-base)** — I captained my university's first competitive programming team and helped write problems for five campus contests. This team knowledge base collects 111 articles across number theory, combinatorics, game theory, probability, linear algebra, computational geometry, and dynamic programming, with C++17 and Python reference code.
+**[Close Reading PDF](https://github.com/AlanAkillove/close-reading-pdf)** — Turn English papers and articles into printable bilingual reading notes with AI and XeLaTeX.
 
-**[Close Reading PDF](https://github.com/AlanAkillove/close-reading-pdf)** — An Agent workflow and XeLaTeX template that turns English articles, papers, and reports into printable bilingual close-reading PDFs with marginal notes.
+<details>
+<summary>More projects &amp; tools</summary>
 
-Small tools and team templates:
+- [MMSkills](https://github.com/AlanAkillove/MMSkills) — AI-assisted mathematical modeling, programming, and writing.
+- [Ctrl Wheel Zoom](https://github.com/AlanAkillove/ctrl-wheel-zoom) — Zoom controls for Obsidian.
+- [Python Competition Templates](https://github.com/AlanAkillove/CQUE-ACM-Competition-Templates-Py) — Algorithms for programming contests.
+- [LaTeX Problem Templates](https://github.com/AlanAkillove/CQUE-ACMers-Competition-Templates-Latex) — Convert Markdown problem sets to contest PDFs.
+- [CQUPT 802 Data Structures](https://github.com/AlanAkillove/cqupt-802-data-structures) — A searchable index of 661 exam questions.
+- [FreqPartitionDict](https://github.com/AlanAkillove/FreqPartitionDict) — A header-only C++17 dictionary organized by frequency.
+- [VibeAnything](https://github.com/AlanAkillove/VibeAnything) — A guide to AI-assisted coding for undergraduates.
+- [More Vision Worth It?](https://github.com/AlanAkillove/more-vision-worth-it) — Does more visual evidence improve recognition?
+- [AlgoFlow](https://github.com/AlanAkillove/AlgoFlow) — Visualize algorithms from Markdown for classroom presentations.
 
-- [Ctrl Wheel Zoom](https://github.com/AlanAkillove/ctrl-wheel-zoom) — an Obsidian plugin for Ctrl + wheel zooming of notes, with zoom lock, per-pane memory, and auto-zoom rules by file type, folder, or tag.
-- [CQUE-ACMers Python templates](https://github.com/AlanAkillove/CQUE-ACM-Competition-Templates-Py) — a 21-topic competitive-programming template handbook with 8,600+ lines, 160+ linked problems, and tests.
-- [CQUE-ACMers LaTeX problem template](https://github.com/AlanAkillove/CQUE-ACMers-Competition-Templates-Latex) — a Markdown-to-PDF contest problem-set template with the team's cover, watermark, and footer styles; open source, with school emblems remaining the property of the university.
-
-## More work
-
-- [cqupt-802-data-structures](https://github.com/AlanAkillove/cqupt-802-data-structures) — 18 years and 661 structured exam questions with a machine-readable metadata index.
-- [FreqPartitionDict](https://github.com/AlanAkillove/FreqPartitionDict) — A C++17 header-only frequency-partitioned dictionary with tests and benchmarks.
-- [VibeAnything](https://github.com/AlanAkillove/VibeAnything) — A 68-article Vibe Coding guide for computer-science undergraduates.
-- [More vision worth it?](https://github.com/AlanAkillove/more-vision-worth-it) — A Phase-0 audit of when additional visual evidence actually improves recognition (a scoped negative result).
-- [AlgoFlow](https://github.com/AlanAkillove/AlgoFlow) — A Markdown-based algorithm visualization and presentation tool for ACM teaching.
+</details>
 
 ---
 
